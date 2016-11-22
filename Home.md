@@ -32,14 +32,20 @@ BossConf is designed to do the following:
 <a name="goals"></a>
 ### How does BossConf accomplish its goals?
 ***
-It has an `__init__` function which goes to the file path and  opens the file you asked for. Form here you call the `get` function which uses an list to access the depth level you need:
+![](https://s21.postimg.org/xwwdy260n/yaml.png) ![](https://s11.postimg.org/uicqqkvlv/stringparse.png)
 
-![](https://s11.postimg.org/uicqqkvlv/stringparse.png)
+Used as CLI:
 
-- if you want to access **apples** you need to call `BossConf.get(['anne','has'])`
-- if you want to acces the list **has pears** you call `BossConf.get(['anne','marry' ])`
+Used as library:
+
+You just need to import the module and instantiate it with the path to the file and the file you need.
+
+`parsing_file = BossConf("/path/to/file/, "filename.extension")`
+
+Form here you call the `.get()` function which uses an list to access the depth level you need:
+
+- if you want to access **apples** you need to call `parsing_file.get(['anne','has'])`
+- if you want to acces the list **has pears** you call `parsing_file.get(['anne','marry' ])`
 
 ### Team
-[Mihail Vasile](https://www.facebook.com/mihail.c.vasile?fref=ts) | [Bogdan Radu](https://www.facebook.com/bogdan.radu.b?fref=ts)
-
-    Copyright (c) devops.emag.ro. All rights reserved.
+[Mihail Vasile](https://www.facebook.com/mihail.c.vasile?fref=ts) | [Bogdan Radu](https://www.facebook.com/bogdan.radu.b?fref=ts) | [Cristi Catana](https://www.facebook.com/CHRIS.BUUREN)
