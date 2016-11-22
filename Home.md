@@ -40,7 +40,7 @@ Used as library:
 
 You just need to import the module and instantiate it with the path to the file and the file you need.
 
-`parsing_file = BossConf("/path/to/file/, "filename.extension")`
+`parsing_file = BossConf("/path/to/file/, filename.extension")`
 
 Form here you call the `.get()` function which uses an list to access the depth level you need:
 
