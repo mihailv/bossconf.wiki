@@ -32,7 +32,7 @@ BossConf is designed to do the following:
 <a name="goals"></a>
 ### How does BossConf accomplish its goals?
 ***
-![](https://s21.postimg.org/xwwdy260n/yaml.png) ![](https://s11.postimg.org/uicqqkvlv/stringparse.png)
+![](https://s15.postimg.org/xsns4uyff/yaml.png) ![](https://s11.postimg.org/uicqqkvlv/stringparse.png)
 
 Used as CLI:
 
