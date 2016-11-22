@@ -15,5 +15,5 @@ This is an open source project created for users who don't know how to parse yam
 ### What is BossConf for?
 <a name="solve"></a>
 ### What problem does BossConf solve?
-<a name="golas"></a>
+<a name="goals"></a>
 ### How does BossConf acomplish its goals?
