@@ -21,7 +21,7 @@ This is an open source project created for users who don't know or don't have th
 BossConf is designed to do the following:
 * Fast parsing for yaml and json.
 
-* Multiple levels for depth of the parsing.
+* Multiple levels of depth for parsing.
 
 * Easy access to options and to files.
 
@@ -34,26 +34,31 @@ BossConf is designed to do the following:
 <a name="goals"></a>
 ### How does BossConf accomplish its goals?
 ***
-![](https://s15.postimg.org/xsns4uyff/yaml.png) ![](https://s11.postimg.org/uicqqkvlv/stringparse.png)
+![](https://s14.postimg.org/a2rbl93i9/yaml.png)
 
 #### Used as CLI:
 
 After installing the module you can use it as `stdin` using `cat` or `echo` command. It's simple and you can use it as:
 
-- if you want to access **apples** you use `cat example.json | bossconf "anne, has"`
+`cat example.json | bossconf "anne, has"` will return 
+- **apples**
 
-- if you want to access the list **['has pears']** you use `echo '{"anne":{"has":"apples","marry":["has pears"]}}' | bossconf 'anne, marry'`
+`echo '{"anne":{"has":"apples","marry":["has pears"]}}' | bossconf 'anne, marry'` will return
+- **['has pears']**
 
 #### Used as library:
 
 You just need to import the module and instantiate it with the path to the file and the file you need.
 
-`parsing_file = BossConf("/path/to/file/, example.json")`
+`config_data = BossConf('/path/to/file/', 'example.json')`
 
 Form here you call the `.get()` function which uses an list to access the depth level you need:
 
-- if you want to access **apples** you need to call `parsing_file.get(['anne','has'])`
-- if you want to acces the list **['has pears']** you call `parsing_file.get(['anne','marry' ])`
+`parsing_file.get(['anne','has'])` will give you
+- **apples** 
+
+`parsing_file.get(['anne','marry' ])` will return
+- **['has pears']**
 
 ### Team
 ***
