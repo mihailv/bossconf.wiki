@@ -34,18 +34,24 @@ BossConf is designed to do the following:
 ***
 ![](https://s15.postimg.org/xsns4uyff/yaml.png) ![](https://s11.postimg.org/uicqqkvlv/stringparse.png)
 
-Used as CLI:
+#### Used as CLI:
 
-Used as library:
+After installing the module you can use it as `stdin` using `cat` or `echo` command. It's simple and you can use it as:
+
+- if you want to access **apples** you use `cat example.json | bossconf "anne, has"`
+
+- if you want to access the list **['has pears']** you use `echo '{"anne":{"has":"apples","marry":["has pears"]}}' | bossconf 'anne, marry'`
+
+#### Used as library:
 
 You just need to import the module and instantiate it with the path to the file and the file you need.
 
-`parsing_file = BossConf("/path/to/file/, filename.extension")`
+`parsing_file = BossConf("/path/to/file/, example.json")`
 
 Form here you call the `.get()` function which uses an list to access the depth level you need:
 
 - if you want to access **apples** you need to call `parsing_file.get(['anne','has'])`
-- if you want to acces the list **has pears** you call `parsing_file.get(['anne','marry' ])`
+- if you want to acces the list **['has pears']** you call `parsing_file.get(['anne','marry' ])`
 
 ### Team
 [Mihail Vasile](https://www.facebook.com/mihail.c.vasile?fref=ts) | [Bogdan Radu](https://www.facebook.com/bogdan.radu.b?fref=ts) | [Cristi Catana](https://www.facebook.com/CHRIS.BUUREN)
