@@ -1,6 +1,7 @@
 ## Welcome to the BossConf wiki! 
 ![](https://s15.postimg.org/k1rrdjc2j/json_logo_hy4xxp.png)
-## About:
+### About:
+***
 1. [What is BossConf?](#about?)
 2. [What is BossConf for?](#for)
 3. [What problem does BossConf solve?](#solve)
@@ -27,7 +28,8 @@ BossConf is designed to do the following:
 <a name="solve"></a>
 ### What problem does BossConf solve?
 ***
-* BossConf solves daily necessities work with config files containing credentials or config files. 
+- BossConf solves daily necessities work with config files. 
+- BossConf will also solve daily necessities with credential files.
 
 <a name="goals"></a>
 ### How does BossConf accomplish its goals?
