@@ -54,4 +54,5 @@ Form here you call the `.get()` function which uses an list to access the depth 
 - if you want to acces the list **['has pears']** you call `parsing_file.get(['anne','marry' ])`
 
 ### Team
+***
 [Mihail Vasile](https://www.facebook.com/mihail.c.vasile?fref=ts) | [Bogdan Radu](https://www.facebook.com/bogdan.radu.b?fref=ts) | [Cristi Catana](https://www.facebook.com/CHRIS.BUUREN)
